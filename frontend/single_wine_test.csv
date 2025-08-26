@@ -1,0 +1,2 @@
+name,description,price,stock_quantity,category,vintage,country,region,winery,grape_variety,alcohol_content,image_url
+"Test Wine","Vino de prueba simple",25.00,10,"Tinto","2023","Argentina","Mendoza","Bodega Test","Malbec","13.5%","" 

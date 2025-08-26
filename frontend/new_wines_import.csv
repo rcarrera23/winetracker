@@ -1,0 +1,11 @@
+name,description,price,stock_quantity,category,vintage,country,region,winery,grape_variety,alcohol_content,image_url
+"Malbec Reserva Premium","Vino tinto argentino de alta calidad con notas de ciruela negra y chocolate",45.99,25,"Tinto","2022","Argentina","Mendoza","Bodega Luigi Bosca","Malbec","14.2%",""
+"Chardonnay Valle de Casablanca","Vino blanco chileno elegante con notas de manzana verde y vainilla",32.50,30,"Blanco","2023","Chile","Valle de Casablanca","Viña Veramonte","Chardonnay","13.5%",""
+"Pinot Noir Oregon","Vino tinto estadounidense con aromas de cereza y especias",58.75,20,"Tinto","2021","Estados Unidos","Willamette Valley","Domaine Drouhin","Pinot Noir","13.8%",""
+"Sauvignon Blanc Marlborough","Vino blanco neozelandés fresco con notas cítricas y hierbas",41.25,35,"Blanco","2023","Nueva Zelanda","Marlborough","Cloudy Bay","Sauvignon Blanc","12.5%",""
+"Tempranillo Rioja","Vino tinto español tradicional con notas de frutos rojos y roble",67.80,18,"Tinto","2020","España","Rioja","Bodegas Muga","Tempranillo","14.0%",""
+"Riesling Mosel","Vino blanco alemán semidulce con notas de manzana y miel",38.90,22,"Blanco","2022","Alemania","Mosel","Dr. Loosen","Riesling","11.5%",""
+"Syrah Barossa Valley","Vino tinto australiano robusto con notas de frutos negros y pimienta",52.40,28,"Tinto","2021","Australia","Barossa Valley","Penfolds","Syrah","14.5%",""
+"Prosecco Valdobbiadene","Vino espumante italiano seco con burbujas finas y notas de pera",29.99,40,"Espumante","2023","Italia","Valdobbiadene","Bottega","Glera","11.0%",""
+"Zinfandel California","Vino tinto californiano con notas de frutos rojos y especias",48.75,24,"Tinto","2022","Estados Unidos","Napa Valley","Ridge Vineyards","Zinfandel","15.2%",""
+"Albariño Rías Baixas","Vino blanco español fresco con notas de melocotón y flores blancas",36.50,26,"Blanco","2023","España","Rías Baixas","Pazo de Señorans","Albariño","12.8%","" 

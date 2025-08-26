@@ -1,0 +1,11 @@
+name,description,price,stock_quantity,category,vintage,country,region,winery,grape_variety,alcohol_content,image_url
+"Château Margaux 2015","Un vino tinto excepcional de Burdeos con notas de frutas negras y taninos sedosos",1500.00,5,"Tinto","2015","Francia","Burdeos","Château Margaux","Cabernet Sauvignon","13.5%","https://example.com/margaux.jpg"
+"Dom Pérignon 2012","Champagne premium con burbujas finas y notas de manzana verde y almendras",800.00,8,"Champagne","2012","Francia","Champagne","Moët & Chandon","Chardonnay","12.5%","https://example.com/domperignon.jpg"
+"Opus One 2018","Blend de Cabernet Sauvignon y Merlot con aromas de cereza negra y especias",1200.00,3,"Tinto","2018","Estados Unidos","Napa Valley","Opus One","Cabernet Sauvignon","14.2%","https://example.com/opusone.jpg"
+"Vega Sicilia Único 2010","Vino tinto español de la Ribera del Duero con gran complejidad",900.00,4,"Tinto","2010","España","Ribera del Duero","Vega Sicilia","Tempranillo","14.0%","https://example.com/vegasicilia.jpg"
+"Barolo Monfortino 2013","Barolo italiano con notas de trufa, cereza y taninos potentes",1800.00,2,"Tinto","2013","Italia","Piamonte","Giacomo Conterno","Nebbiolo","14.5%","https://example.com/barolo.jpg"
+"Château d'Yquem 2015","Sauternes dulce con notas de miel, albaricoque y frutas exóticas",2200.00,3,"Dulce","2015","Francia","Sauternes","Château d'Yquem","Sémillon","13.8%","https://example.com/yquem.jpg"
+"Penfolds Grange 2016","Shiraz australiano con aromas de frutas negras y especias",1100.00,6,"Tinto","2016","Australia","Barossa Valley","Penfolds","Shiraz","14.8%","https://example.com/grange.jpg"
+"Château Lafite Rothschild 2017","Bordeaux de primera clase con elegancia y complejidad",2000.00,4,"Tinto","2017","Francia","Burdeos","Château Lafite Rothschild","Cabernet Sauvignon","13.9%","https://example.com/lafite.jpg"
+"Krug Grande Cuvée","Champagne de alta gama con gran complejidad y persistencia",1500.00,5,"Champagne","NV","Francia","Champagne","Krug","Chardonnay","12.3%","https://example.com/krug.jpg"
+"Tignanello 2019","Super Toscano con notas de frutas rojas y especias mediterráneas",700.00,7,"Tinto","2019","Italia","Toscana","Antinori","Sangiovese","14.1%","https://example.com/tignanello.jpg" 

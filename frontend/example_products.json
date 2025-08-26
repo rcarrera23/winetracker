@@ -1,0 +1,76 @@
+{
+  "export_date": "2025-01-16T00:00:00.000Z",
+  "total_products": 5,
+  "products": [
+    {
+      "name": "Château Latour 2016",
+      "description": "Bordeaux de primera clase con notas de frutas negras y taninos elegantes",
+      "price": 1600.00,
+      "stock_quantity": 4,
+      "category": "Tinto",
+      "vintage": "2016",
+      "country": "Francia",
+      "region": "Burdeos",
+      "winery": "Château Latour",
+      "grape_variety": "Cabernet Sauvignon",
+      "alcohol_content": "13.7%",
+      "image_url": "https://example.com/latour.jpg"
+    },
+    {
+      "name": "Sassicaia 2018",
+      "description": "Super Toscano con aromas de frutas negras y especias",
+      "price": 950.00,
+      "stock_quantity": 6,
+      "category": "Tinto",
+      "vintage": "2018",
+      "country": "Italia",
+      "region": "Toscana",
+      "winery": "Tenuta San Guido",
+      "grape_variety": "Cabernet Sauvignon",
+      "alcohol_content": "14.3%",
+      "image_url": "https://example.com/sassicaia.jpg"
+    },
+    {
+      "name": "Cristal 2014",
+      "description": "Champagne premium con burbujas finas y notas de frutas blancas",
+      "price": 1200.00,
+      "stock_quantity": 3,
+      "category": "Champagne",
+      "vintage": "2014",
+      "country": "Francia",
+      "region": "Champagne",
+      "winery": "Louis Roederer",
+      "grape_variety": "Chardonnay",
+      "alcohol_content": "12.4%",
+      "image_url": "https://example.com/cristal.jpg"
+    },
+    {
+      "name": "Almaviva 2019",
+      "description": "Blend chileno con influencia francesa, notas de frutas rojas y especias",
+      "price": 850.00,
+      "stock_quantity": 8,
+      "category": "Tinto",
+      "vintage": "2019",
+      "country": "Chile",
+      "region": "Valle del Maipo",
+      "winery": "Viña Almaviva",
+      "grape_variety": "Cabernet Sauvignon",
+      "alcohol_content": "14.0%",
+      "image_url": "https://example.com/almaviva.jpg"
+    },
+    {
+      "name": "Château Cheval Blanc 2015",
+      "description": "Bordeaux de Saint-Émilion con elegancia y complejidad excepcional",
+      "price": 1400.00,
+      "stock_quantity": 5,
+      "category": "Tinto",
+      "vintage": "2015",
+      "country": "Francia",
+      "region": "Saint-Émilion",
+      "winery": "Château Cheval Blanc",
+      "grape_variety": "Merlot",
+      "alcohol_content": "13.6%",
+      "image_url": "https://example.com/chevalblanc.jpg"
+    }
+  ]
+} 
